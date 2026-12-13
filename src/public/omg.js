@@ -5,7 +5,9 @@
 (() => {
 	// href -> label. Kept free of `[[`, `]]` and `{word}` once minified: omg.lol and weblog.lol
 	// treat those as their own tags inside the page (build-omglol.mjs checks).
+	// adamdjbrett.com is the main site, so it leads the nav on every page.
 	const links = {
+		"https://www.adamdjbrett.com/": "★ main site: adamdjbrett.com",
 		"https://adjb.lol/": "~/home",
 		"https://adjb.weblog.lol/about": "about",
 		"https://adjb.lol/now": "now",
@@ -14,7 +16,6 @@
 		"https://adjb.weblog.lol/": "weblog",
 		"https://adjb.some.pics/": "pics",
 		"https://term.adjb.lol/": "term",
-		"https://www.adamdjbrett.com/": "adamdjbrett.com",
 	};
 	// Other addresses that serve the same page
 	const alias = {

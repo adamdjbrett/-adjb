@@ -16,5 +16,5 @@
 This field allows links only.
 
 ```
-Decoding religion, media, and culture. Short notes from a religion scholar, educator, and web developer in Nashville. Longer writing is on <a href="https://www.adamdjbrett.com/blog/">my blog</a>.
+Decoding religion, media, and culture. Short notes from a religion scholar, educator, and web developer in Nashville. My main site is <a href="https://www.adamdjbrett.com/">adamdjbrett.com</a>; longer writing is on <a href="https://www.adamdjbrett.com/blog/">my blog</a>.
 ```
