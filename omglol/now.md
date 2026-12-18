@@ -51,3 +51,5 @@ This is a [now page](https://nownownow.com/about): what has my attention at the 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","@id":"https://adjb.lol/now#webpage","url":"https://adjb.lol/now","name":"Now · Adam DJ Brett","description":"What Adam DJ Brett is reading, watching, and making now.","isPartOf":{"@id":"https://adjb.lol/#webpage"},"about":{"@type":"Person","@id":"https://www.adamdjbrett.com#person","name":"Adam DJ Brett","url":"https://www.adamdjbrett.com/"}}
 </script>
+
+<script>document.addEventListener('DOMContentLoaded',()=>{const nav=document.querySelector('.adjb-nav');if(nav&&!nav.querySelector('a[href="https://adjb.later.place/"]'))nav.lastElementChild.before(Object.assign(document.createElement('a'),{href:'https://adjb.later.place/',textContent:'links'}))})</script>

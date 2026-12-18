@@ -15,6 +15,7 @@
 		"https://adjb.status.lol/": "status",
 		"https://adjb.weblog.lol/": "weblog",
 		"https://adjb.some.pics/": "pics",
+		"https://adjb.later.place/": "links",
 		"https://term.adjb.lol/": "term",
 	};
 	// Other addresses that serve the same page
